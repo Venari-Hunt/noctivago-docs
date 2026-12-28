@@ -36,6 +36,41 @@
     <h1>What's new</h1>
     <p class="subtitle">The 15 most recent releases, newest first. The app updates itself; see the <a href="https://github.com/Venari-Hunt/Noctivago/blob/master/CHANGELOG.md">full changelog</a> for every release since the first one.</p>
 
+    <h2 id="v0.1.280">v0.1.280 — Long sounds keep playing in the tray</h2>
+    <ul>
+      <li><strong>Fixed: a sound longer than 10 minutes keeps looping while Noctívago is in the tray or behind another window.</strong> It used to play to its end once and then stay silent.</li>
+      <li><strong>Fixed: occasional and scheduled sounds keep their timing in the tray.</strong> After more than five minutes of silence, the next one could come up to a minute late. A schedule you change also counts at once.</li>
+      <li><strong>Fixed: a file that cannot be read no longer keeps the rest of the mix from starting.</strong></li>
+      <li><strong>Fixed: Pause and Play in quick succession no longer doubles a loop.</strong></li>
+    </ul>
+
+    <h2 id="v0.1.279">v0.1.279 — Plugins follow the update channel</h2>
+    <ul>
+      <li><strong>Plugins switch with the app.</strong> On Nightly, plugins get their newest test builds too. Going back to Stable puts the stable plugins back, even when that means an older version.</li>
+    </ul>
+
+    <h2 id="v0.1.278">v0.1.278 — Stable or Nightly updates</h2>
+    <ul>
+      <li><strong>New: Settings → General → Updates → Update channel.</strong> Stable (the default) gets tested releases only. Nightly gets the newest changes before they are released, and may have bugs.</li>
+      <li><strong>Going back to Stable is safe.</strong> Switch back any time: the latest stable version installs over the nightly one. Noctívago now keeps a backup of your library at every update, and if an older version can't read data a newer one saved, it puts back the last copy it can read. Nothing is deleted.</li>
+    </ul>
+
+    <h2 id="v0.1.276">v0.1.276 — Pick where the sound plays</h2>
+    <ul>
+      <li><strong>New: Settings → General → Audio → Output device.</strong> Choose which speakers or headphones Noctívago plays through, and change it while it is playing. Automatic keeps your system default. The choice is remembered on this PC.</li>
+    </ul>
+
+    <h2 id="v0.1.275">v0.1.275 — Reverse saves the way Remix plays it</h2>
+    <ul>
+      <li><strong>Fixed: a saved sound with Echo no longer ends in a long echo tail.</strong> The saved loop kept its length and the echo wraps around the loop end, like the live preview, so the loop no longer jumps from the end to the middle.</li>
+      <li><strong>Changed: Speed, Pitch and Reverse now run before the filters when a sound is saved, the same order the Remix preview plays them in.</strong> Echo on a reversed sound now repeats after each sound instead of swelling into it, and echo timing no longer stretches with Speed. Needs Remix 1.2.4, which plays Reverse live.</li>
+    </ul>
+
+    <h2 id="v0.1.274">v0.1.274 — Softer dark background</h2>
+    <ul>
+      <li><strong>Changed: the app background is now dark gray instead of pure black.</strong> Raised panels are a step lighter so layers still read clearly.</li>
+    </ul>
+
     <h2 id="v0.1.273">v0.1.273 — Compress sounds already in your library</h2>
     <ul>
       <li><strong>New: Settings → Library → Compress library sounds.</strong> WAV sounds stored in your library become FLAC: the same sound, about half the space. Each file is checked to decode to exactly the same audio before it is kept; the few that can't be stored exactly stay WAV. The change finishes when Noctívago next starts, so nothing you are playing is interrupted. Sounds you play from their own folder are never touched.</li>
@@ -83,37 +118,6 @@
     <h2 id="v0.1.265">v0.1.265 — Sleep timer can start on its own</h2>
     <ul>
       <li><strong>New in the sleep timer: "Start this timer every time Noctívago opens."</strong> Tick it once and every launch starts a timer with the last minutes (or time of day) and action you used, with no need to open the timer. Untick it in the same place to stop. A timer still running from before you closed the app is resumed instead of being replaced.</li>
-    </ul>
-
-    <h2 id="v0.1.264">v0.1.264 — Faster exports with pitched sounds</h2>
-    <ul>
-      <li><strong>Exports with Random Interval or Scheduled sounds that change pitch each play are much faster.</strong> Each pitch is now prepared once and reused, instead of once for every single play. On a 1-hour beach mix the whole export went from 71 seconds to 43; long exports gain much more. Pitches can differ from before by a tiny, inaudible amount.</li>
-      <li><strong>Long Opus exports no longer slow down near the end.</strong> The last part of a 9-hour export used to re-read hours of each looping sound before mixing it. The result is identical.</li>
-    </ul>
-
-    <h2 id="v0.1.263">v0.1.263 — Faster Opus exports</h2>
-    <ul>
-      <li><strong>With "Faster export" on, saving to Opus mixes and compresses several stretches of the export at once</strong> instead of one long pass. On a 1-hour beach mix the last step went from 43 seconds to about 20; longer exports gain more. The result sounds the same.</li>
-    </ul>
-
-    <h2 id="v0.1.260">v0.1.260 — Faster long exports</h2>
-    <ul>
-      <li><strong>Long exports are faster again.</strong> Sounds that play now and then are combined with much less wasted work, and saving to MP3, Opus, FLAC or Ogg now happens while the mix is still being made instead of after it. A 9-hour beach mix went from about 19 minutes to under 16 (a 1-hour version: 2:22 to 1:33). The result sounds the same.</li>
-    </ul>
-
-    <h2 id="v0.1.259">v0.1.259 — A title bar that matches the app</h2>
-    <ul>
-      <li><strong>The window has its own dark title bar now</strong> instead of the plain Windows one: the app icon and name on the left, and minimize, maximize and close in matching colors on the right. Dragging, double-click to maximize and Windows snap layouts work as before.</li>
-    </ul>
-
-    <h2 id="v0.1.258">v0.1.258 — Faster exports for sounds that play rarely</h2>
-    <ul>
-      <li><strong>Exports are much faster when a Random Interval or Scheduled sound plays only now and then.</strong> A sound playing every few minutes across a long export used to be prepared as one piece as long as the whole export, which could take many minutes on its own. On a test 9-hour beach mix, the whole export went from 13.5 minutes to just over 2. The result sounds the same.</li>
-    </ul>
-
-    <h2 id="v0.1.257">v0.1.257 — Much faster YouTube imports</h2>
-    <ul>
-      <li><strong>Adding a sound from YouTube is now dozens of times faster.</strong> Ten minutes of an 8-hour rain video used to take about 5 minutes to download; now it takes around 10 to 15 seconds. Works in Add from link and Browse Sounds. If the fast way doesn't work for a link, the app quietly uses the old one.</li>
     </ul>
 
     <p><a href="https://github.com/Venari-Hunt/Noctivago/blob/master/CHANGELOG.md">Older releases →</a></p>
