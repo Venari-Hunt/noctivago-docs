@@ -36,6 +36,13 @@
     <h1>What's new</h1>
     <p class="subtitle">The 15 most recent releases, newest first. The app updates itself; see the <a href="https://github.com/Venari-Hunt/Noctivago/blob/master/CHANGELOG.md">full changelog</a> for every release since the first one.</p>
 
+    <h2 id="v0.1.282">v0.1.282 — Exports and composites stay whole</h2>
+    <ul>
+      <li><strong>Fixed: an export that fails or is cut off no longer ruins the earlier one.</strong> Exporting a preset again at the same length uses the same file name; the finished file is now replaced only when the new one is complete. If the old one is open in a player, the new one gets a number after its name.</li>
+      <li><strong>Fixed: remaking a composite no longer drops a layer whose sound is missing.</strong> It stops and says which layer it is, so you can pick another sound or take that layer out.</li>
+      <li><strong>Remix 1.2.5, a plugin update, keeps your edits.</strong> After a save, Cancel or opening the sound again could bring back older settings, and a change made just before picking another sound was lost.</li>
+    </ul>
+
     <h2 id="v0.1.281">v0.1.281 — Safer preset files</h2>
     <ul>
       <li><strong>Presets from other people are checked before use.</strong> The settings inside a preset file, one sent to you or from the Community, are now checked when you import it. Please update before importing presets you did not make.</li>
@@ -113,11 +120,6 @@
     <h2 id="v0.1.267">v0.1.267 — Auto-started sleep timer asks first</h2>
     <ul>
       <li><strong>When the sleep timer is set to start every time Noctívago opens, it now tells you first.</strong> A notice says what the timer will do and how long it is, and counts down 20 seconds before starting. "Don't start" skips it this time; "Start now" starts it right away.</li>
-    </ul>
-
-    <h2 id="v0.1.266">v0.1.266 — Only one copy of the app opens</h2>
-    <ul>
-      <li><strong>Opening Noctívago while it's already running now brings back the open window</strong> instead of starting a second copy. This covers clicking the pinned taskbar icon while the app sits in the tray or is minimized.</li>
     </ul>
 
     <p><a href="https://github.com/Venari-Hunt/Noctivago/blob/master/CHANGELOG.md">Older releases →</a></p>
